@@ -1,0 +1,335 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #f9f9f9;
+}
+
+a {
+  text-decoration: none;
+  color: #337ab7;
+}
+
+a:hover {
+  color: #23527c;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.header {
+  background-color: #333;
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+}
+
+.header nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: space-between;
+}
+
+.header nav ul li {
+  margin-right: 20px;
+}
+
+.header nav a {
+  color: #fff;
+}
+
+.footer {
+  background-color: #333;
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+  clear: both;
+}
+
+.product-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.product {
+  margin: 20px;
+  width: calc(33.33% - 20px);
+  background-color: #fff;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.product img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px 10px 0 0;
+}
+
+.product h2 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.product p {
+  font-size: 14px;
+  color: #666;
+}
+
+.product .price {
+  font-size: 18px;
+  font-weight: bold;
+  color: #337ab7;
+}
+
+.product-page {
+  padding: 20px;
+}
+
+.product-page img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.product-page h1 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.product-page p {
+  font-size: 16px;
+  color: #666;
+}
+
+.product-page .price {
+  font-size: 24px;
+  font-weight: bold;
+  color: #337ab7;
+}
+
+.home-page {
+  padding: 20px;
+}
+
+.home-page h1 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.home-page p {
+  font-size: 18px;
+  color: #666;
+}
+
+.login-page {
+  padding: 20px;
+}
+
+.login-page h1 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.login-page form {
+  width: 50%;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.login-page form input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 20px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+.login-page form button {
+  width: 100%;
+  padding: 10px;
+  background-color: #337ab7;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.login-page form button:hover {
+  background-color: #23527c;
+}
+
+.signup-page {
+  padding: 20px;
+}
+
+.signup-page h1 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.signup-page form {
+  width: 50%;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.signup-page form input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 20px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+.signup-page form button {
+  width: 100%;
+  padding: 10px;
+  background-color: #337ab7;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.signup-page form button:hover {
+  background-color: #23527c;
+}
+
+.cart-page {
+  padding: 20px;
+}
+
+.cart-page h1 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.cart-page table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.cart-page table th {
+  background-color: #333;
+  color: #fff;
+  padding: 10px;
+  border: 1px solid #ddd;
+}
+
+.cart-page table td {
+  padding: 10px;
+  border: 1px solid #ddd;
+}
+
+.cart-page table td img {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.wishlist-page {
+  padding: 20px;
+}
+
+.wishlist-page h1 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.wishlist-page table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.wishlist-page table th {
+  background-color: #333;
+  color: #fff;
+  padding: 10px;
+  border: 1px solid #ddd;
+}
+
+.wishlist-page table td {
+  padding: 10px;
+  border: 1px solid #ddd;
+}
+
+.wishlist-page table td img {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.contact-page {
+  padding: 20px;
+}
+
+.contact-page h1 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.contact-page form {
+  width: 50%;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.contact-page form input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 20px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+.contact-page form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 20px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+.contact-page form button {
+  width: 100%;
+  padding: 10px;
+  background-color: #337ab7;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.contact-page form button:hover {
+  background-color: #23527c;
+}

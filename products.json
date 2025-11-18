@@ -1,0 +1,247 @@
+
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "T-shirt",
+      "description": "Casual wear T-shirt for men",
+      "price": 499,
+      "category": "Men's Clothing",
+      "subcategory": "T-shirts",
+      "colors": ["White", "Black", "Grey"],
+      "sizes": ["S", "M", "L", "XL"],
+      "stock": 100,
+      "image": "https://example.com/t-shirt.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Shirt",
+      "description": "Formal shirt for men",
+      "price": 999,
+      "category": "Men's Clothing",
+      "subcategory": "Shirts",
+      "colors": ["White", "Light Blue", "Striped"],
+      "sizes": ["S", "M", "L", "XL"],
+      "stock": 50,
+      "image": "https://example.com/shirt.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Jeans",
+      "description": "Casual wear jeans for men",
+      "price": 1499,
+      "category": "Men's Clothing",
+      "subcategory": "Jeans",
+      "colors": ["Blue", "Black", "Grey"],
+      "sizes": ["28", "30", "32", "34"],
+      "stock": 75,
+      "image": "https://example.com/jeans.jpg"
+
+    },
+    {
+      "id": 4,
+      "name": "Trousers",
+      "description": "Formal trousers for men",
+      "price": 1999,
+      "category": "Men's Clothing",
+      "subcategory": "Trousers",
+      "colors": ["Black", "Grey", "Brown"],
+      "sizes": ["28", "30", "32", "44"],
+      "stock": 40,
+      "image": "https://example.com/trousers.jpg"
+    },
+    {
+      "id": 5,
+      "name": "Shorts",
+      "description": "Casual wear shorts for men",
+      "price": 699,
+      "category": "Men's Clothing",
+      "subcategory": "Shorts",
+      "colors": ["White", "Black", "Grey"],
+      "sizes": ["S", "M", "L", "XL"],
+      "stock": 80,
+      "image": "https://example.com/shorts.jpg"
+    },
+    {
+      "id": 6,
+      "name": "Jacket",
+      "description": "Leather jacket for men",
+      "price": 2999,
+      "category": "Men's Clothing",
+      "subcategory": "Jackets",
+      "colors": ["Black", "Brown", "Grey"],
+      "sizes": ["S", "M", "L", "XL"],
+      "stock": 30,
+      "image": "https://example.com/jacket.jpg"
+    },
+    {
+      "id": 7,
+      "name": "Suit",
+      "description": "Formal suit for men",
+      "price": 4999,
+      "category": "Men's Clothing",
+      "subcategory": "Suits",
+      "colors": ["Black", "Grey", "Brown"],
+      "sizes": ["S", "M", "L", "XL"],
+      "stock": 20,
+      "image": "https://example.com/suit.jpg"
+    },
+    {
+      "id": 8,
+      "name": "Tie",
+      "description": "Formal tie for men",
+      "price": 299,
+      "category": "Men's Clothing",
+      "subcategory": "Ties",
+      "colors": ["Red", "Blue", "Striped"],
+      "sizes": ["One Size"],
+      "stock": 50,
+      "image": "https://example.com/tie.jpg"
+    },
+    {
+      "id": 9,
+      "name": "Belt",
+      "description": "Leather belt for men",
+      "price": 499,
+      "category": "Men Clothing",
+      "subcategory": "Belts",
+      "colors": ["Black", "Brown", "Grey"],
+      "sizes": ["S", "M", "L", "XL"],
+      "stock": 40,
+      "image": "https://example.com/belt.jpg"
+    },
+    {
+      "id": 10,
+      "name": "Socks",
+      "description": "Casual wear socks for men",
+      "price": 99,
+      "category": "Men's Clothing",
+      "subcategory": "Socks",
+      "colors": ["White", "Black", "Grey"],
+      "sizes": ["S", "M", "L", "XL"],
+      "stock": 100,
+      "image": "https://example.com/socks.jpg"                      
+    },
+                       
+    {
+      "id": 11,
+      "name": "Saree",
+      "description": "Traditional saree for women",
+      "price": 1999,
+      "category": "Women's Clothing",
+      "subcategory": "Sarees",
+      "colors": ["Red", "Blue", "Green"],
+      "sizes": ["One Size"],
+      "stock": 30,
+      "image": "https://example.com/saree.jpg"
+    },
+    {
+      "id": 12,
+      "name": "Lehenga",
+      "description": "Traditional lehenga for women",
+      "price": 2999,
+      "category": "Women's Clothing",
+      "subcategory": "Lehengas",
+      "colors": ["Red", "Pink", "Blue"],
+      "sizes": ["S", "M", "L", "XL"],
+      "stock": 20,
+      "image": "https://example.com/lehenga.jpg"
+    },
+    {
+      "id": 13,
+      "name": "Salwar Kameez",
+      "description": "Traditional salwar kameez for women",
+      "price": 1499,
+      "category": "Women's Clothing",
+      "subcategory": "Salwar Kameez",
+      "colors": ["White", "Pink", "Blue"],
+      "sizes": ["S", "M", "L", "XL"],
+      "stock": 40,
+      "image": "https://example.com/bsalwar-kameezelt.jpg"
+    },
+    {
+      "id": 14,
+      "name": "T-shirt",
+      "description": "Casual wear T-shirt for women",
+      "price": 499,
+      "category": "Women's Clothing",
+      "subcategory": "T-shirts",
+      "colors": ["White", "Black", "Pink"],
+      "sizes": ["S", "M", "L", "XL"],
+      "stock": 80,
+      "image": "https://example.com/t-shirt.jpg"
+    },
+    {
+      "id": 15,
+      "name": "Top",
+      "description": "Casual wear top for women",
+      "price": 699,
+      "category": "Women's Clothing",
+      "subcategory": "Tops",
+      "colors": ["White", "Black", "Pink"],
+      "sizes": ["S", "M", "L", "XL"],
+      "stock": 60,
+      "image": "https://example.com/top.jpg"                      
+    },
+    {
+      "id": 16,
+      "name": "Jeans",
+      "description": "Casual wear jeans for women",
+      "price": 1499,
+      "category": "Women's Clothing",
+      "subcategory": "Jeans",
+      "colors": ["Blue", "Black", "Grey"],
+      "sizes": ["28", "30", "36", "40"],
+      "stock": 50,
+      "image": "https://example.com/jeans.jpg"
+    },
+    {
+      "id": 17,
+      "name": "Skirt",
+      "description": "Casual wear skirt for women",
+      "price": 999,
+      "category": "Women's Clothing",
+      "subcategory": "Skirts",
+      "colors": ["White", "Black", "Pink"],
+      "sizes": ["S", "M", "L", "XL"],
+      "stock": 40,
+      "image": "https://example.com/skirt.jpg"
+    },
+    {
+      "id": 18,
+      "name": "Dress",
+      "description": "Casual wear dress for women",
+      "price": 1999,
+      "category": "Women's Clothing",
+      "subcategory": "Dresses",
+      "colors": ["White", "Black", "Pink"],
+      "sizes": ["S", "M", "L", "XL"],
+      "stock": 30,
+      "image": "https://example.com/dress.jpg"
+    },
+    {
+      "id": 19,
+      "name": "Jacket",
+      "description": "Leather jacket for women",
+      "price": 2999,
+      "category": "Women's Clothing",
+      "subcategory": "Jackets",
+      "colors": ["Black", "Brown", "Grey"],
+      "sizes": ["S", "M", "L", "XL"],
+      "stock": 20,
+      "image": "https://example.com/jacket.jpg"
+    },
+    {
+      "id": 20,
+      "name": "Handbag",
+      "description": "Fashion handbag for women",
+      "price": 1249,
+      "category": "Women's Clothing",
+      "subcategory": "Jackets",
+      "colors": ["Black", "Brown", "Grey"],
+      "sizes": ["S", "M", "L", "XL"],
+      "stock": 20,
+      "image": "https://example.com/handbag.jpg"
+    }]
+
+}
